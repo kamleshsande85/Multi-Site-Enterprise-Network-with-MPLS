@@ -560,25 +560,6 @@ Project1-MultiSite-Enterprise/
 ├── README.md
 ├── Topology/
 │   └── network-diagram.png
-├── Configurations/
-│   ├── HQ/
-│   │   ├── HQ-CORE.txt
-│   │   └── HQ-EDGE.txt
-│   ├── Delhi/
-│   │   ├── BR1-CORE.txt
-│   │   ├── BR1-EDGE.txt
-│   │   └── PE1.txt
-│   ├── Bangalore/
-│   │   ├── BR2-CORE.txt
-│   │   ├── BR2-EDGE.txt
-│   │   └── PE2.txt
-│   ├── Pune/
-│   │   ├── BR3-CORE.txt
-│   │   ├── BR3-EDGE.txt
-│   │   └── PE3.txt
-│   └── SP-Core/
-│       ├── P-CORE-SWITCH.txt
-│       └── P-CORE-ROUTER.txt
 ├── Screenshots/
 │   ├── Ping-HQ-to-Delhi.png
 │   ├── Ping-HQ-to-Bangalore.png
@@ -595,7 +576,3 @@ Project1-MultiSite-Enterprise/
 ```
 
 ---
-
-**Bhai, yeh complete documentation hai!** 🎯
-
-**GitHub par daal do aur LinkedIn post mein link share karo!** 🚀
