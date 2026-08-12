@@ -7,48 +7,13 @@
 **Tools Used:** GNS3 (Network Simulator), Cisco IOS Images (7200 Series, IOSvL2)
 
 **Network Topology:**
-```
-┌─────────────────────────────────────────────────────────────────────────┐
-│                         SP CORE NETWORK                                  │
-│                                                                           │
-│                    ┌─────────────────┐                                    │
-│                    │   P-CORE ROUTER  │                                    │
-│                    │  (172.16.7.34/30)│                                    │
-│                    └────────┬────────┘                                    │
-│                             │                                             │
-│          ┌──────────────────┼──────────────────┐                         │
-│          │                  │                  │                         │
-│    ┌─────┴─────┐    ┌──────┴──────┐   ┌───────┴───────┐                │
-│    │   PE1     │    │    PE2      │   │    PE3        │                │
-│    │ (Delhi)   │    │ (Bangalore) │   │   (Pune)      │                │
-│    │172.16.7.33│    │ 172.16.7.37 │   │ 172.16.7.41  │                │
-│    └─────┬─────┘    └──────┬──────┘   └───────┬───────┘                │
-│          │                  │                  │                         │
-│    ┌─────┴─────┐    ┌──────┴──────┐   ┌───────┴───────┐                │
-│    │ BR1-EDGE  │    │ BR2-EDGE    │   │ BR3-EDGE      │                │
-│    │172.16.7.5 │    │172.16.7.9   │   │172.16.7.13   │                │
-│    └─────┬─────┘    └──────┬──────┘   └───────┬───────┘                │
-│          │                  │                  │                         │
-│    ┌─────┴─────┐    ┌──────┴──────┐   ┌───────┴───────┐                │
-│    │ BR1-CORE  │    │ BR2-CORE    │   │ BR3-CORE      │                │
-│    │(Switch)   │    │ (Switch)    │   │  (Switch)     │                │
-│    └─────┬─────┘    └──────┬──────┘   └───────┬───────┘                │
-│          │                  │                  │                         │
-│          └──────────────────┼──────────────────┘                         │
-│                             │                                             │
-│                    ┌────────┴────────┐                                   │
-│                    │   HQ NETWORK    │                                   │
-│                    │  HQ-CORE (SW)   │                                   │
-│                    │  HQ-EDGE (RTR)  │                                   │
-│                    │ 172.16.3.254/24 │                                   │
-│                    └────────┬────────┘                                   │
-│                             │                                             │
-│                      ┌──────┴──────┐                                     │
-│                      │  INTERNET   │                                     │
-│                      │ 203.0.113.1 │                                     │
-│                      └─────────────┘                                     │
-└─────────────────────────────────────────────────────────────────────────┘
-```
+
+The detailed network topology for this project is included in the GNS3 project file (text-based) and a diagram image in the repository:
+
+- GNS3 project file (open in GNS3 to view full topology): `GNS3-Project/Project1.gns3`
+- Visual diagram (PNG): `Topology/network-diagram.png`
+
+You can open Project1.gns3 in GNS3 to load the exact device layout, links and interface mappings used in this lab.
 
 ---
 
@@ -425,8 +390,7 @@ Sending 5, 100-byte ICMP Echos to 172.16.6.1, timeout is 2 seconds:
 Success rate is 100 percent (5/5)
 ```
 
-**✅ HQ ↔ Pune — End-to-End Connectivity Verified**
-
+**✅ HQ ↔ Pune — End-to-End Connectivity Verified**n
 ---
 
 ### 4. HQ to P-CORE Router Ping Test ✅
