@@ -9,44 +9,44 @@
 **Network Topology:**
 ```
 ┌─────────────────────────────────────────────────────────────────────────┐
-│                         SP CORE NETWORK                                │
-│                                                                         │
-│                    ┌─────────────────┐                                  │
-│                    │   P-CORE ROUTER  │                                  │
-│                    │  (172.16.7.34/30)│                                  │
-│                    └────────┬────────┘                                  │
-│                             │                                           │
-│          ┌──────────────────┼──────────────────┐                       │
-│          │                  │                  │                       │
-│    ┌─────┴─────┐    ┌──────┴──────┐   ┌───────┴───────┐              │
-│    │   PE1     │    │    PE2      │   │    PE3        │              │
-│    │ (Delhi)   │    │ (Bangalore) │   │   (Pune)      │              │
-│    │172.16.7.33│    │ 172.16.7.37 │   │ 172.16.7.41  │              │
-│    └─────┬─────┘    └──────┬──────┘   └───────┬───────┘              │
-│          │                  │                  │                       │
-│    ┌─────┴─────┐    ┌──────┴──────┐   ┌───────┴───────┐              │
-│    │ BR1-EDGE  │    │ BR2-EDGE    │   │ BR3-EDGE      │              │
-│    │172.16.7.5 │    │172.16.7.9   │   │172.16.7.13   │              │
-│    └─────┬─────┘    └──────┬──────┘   └───────┬───────┘              │
-│          │                  │                  │                       │
-│    ┌─────┴─────┐    ┌──────┴──────┐   ┌───────┴───────┐              │
-│    │ BR1-CORE  │    │ BR2-CORE    │   │ BR3-CORE      │              │
-│    │(Switch)   │    │ (Switch)    │   │  (Switch)     │              │
-│    └─────┬─────┘    └──────┬──────┘   └───────┬───────┘              │
-│          │                  │                  │                       │
-│          └──────────────────┼──────────────────┘                       │
-│                             │                                           │
-│                    ┌────────┴────────┐                                 │
-│                    │   HQ NETWORK    │                                 │
-│                    │  HQ-CORE (SW)   │                                 │
-│                    │  HQ-EDGE (RTR)  │                                 │
-│                    │ 172.16.3.254/24 │                                 │
-│                    └────────┬────────┘                                 │
-│                             │                                           │
-│                      ┌──────┴──────┐                                   │
-│                      │  INTERNET   │                                   │
-│                      │ 203.0.113.1 │                                   │
-│                      └─────────────┘                                   │
+│                         SP CORE NETWORK                                  │
+│                                                                           │
+│                    ┌─────────────────┐                                    │
+│                    │   P-CORE ROUTER  │                                    │
+│                    │  (172.16.7.34/30)│                                    │
+│                    └────────┬────────┘                                    │
+│                             │                                             │
+│          ┌──────────────────┼──────────────────┐                         │
+│          │                  │                  │                         │
+│    ┌─────┴─────┐    ┌──────┴──────┐   ┌───────┴───────┐                │
+│    │   PE1     │    │    PE2      │   │    PE3        │                │
+│    │ (Delhi)   │    │ (Bangalore) │   │   (Pune)      │                │
+│    │172.16.7.33│    │ 172.16.7.37 │   │ 172.16.7.41  │                │
+│    └─────┬─────┘    └──────┬──────┘   └───────┬───────┘                │
+│          │                  │                  │                         │
+│    ┌─────┴─────┐    ┌──────┴──────┐   ┌───────┴───────┐                │
+│    │ BR1-EDGE  │    │ BR2-EDGE    │   │ BR3-EDGE      │                │
+│    │172.16.7.5 │    │172.16.7.9   │   │172.16.7.13   │                │
+│    └─────┬─────┘    └──────┬──────┘   └───────┬───────┘                │
+│          │                  │                  │                         │
+│    ┌─────┴─────┐    ┌──────┴──────┐   ┌───────┴───────┐                │
+│    │ BR1-CORE  │    │ BR2-CORE    │   │ BR3-CORE      │                │
+│    │(Switch)   │    │ (Switch)    │   │  (Switch)     │                │
+│    └─────┬─────┘    └──────┬──────┘   └───────┬───────┘                │
+│          │                  │                  │                         │
+│          └──────────────────┼──────────────────┘                         │
+│                             │                                             │
+│                    ┌────────┴────────┐                                   │
+│                    │   HQ NETWORK    │                                   │
+│                    │  HQ-CORE (SW)   │                                   │
+│                    │  HQ-EDGE (RTR)  │                                   │
+│                    │ 172.16.3.254/24 │                                   │
+│                    └────────┬────────┘                                   │
+│                             │                                             │
+│                      ┌──────┴──────┐                                     │
+│                      │  INTERNET   │                                     │
+│                      │ 203.0.113.1 │                                     │
+│                      └─────────────┘                                     │
 └─────────────────────────────────────────────────────────────────────────┘
 ```
 
@@ -84,7 +84,7 @@
 
 ### 1. Delhi Branch (BR1-CORE) — Core Switch
 
-```
+```cisco
 ! ========================================
 ! BR1-CORE (Delhi) — Core Switch
 ! ========================================
@@ -145,7 +145,7 @@ exit
 
 ### 2. Delhi Branch (BR1-EDGE) — CE Router
 
-```
+```cisco
 ! ========================================
 ! BR1-EDGE (Delhi) — CE Router
 ! ========================================
@@ -203,7 +203,7 @@ exit
 
 ### 3. PE1 (Delhi) — Provider Edge Router
 
-```
+```cisco
 ! ========================================
 ! PE1 (Delhi) — Provider Edge Router
 ! ========================================
@@ -260,7 +260,7 @@ mpls ldp advertise-labels
 
 ### 4. P-CORE Router — SP Core
 
-```
+```cisco
 ! ========================================
 ! P-CORE ROUTER — SP Core
 ! ========================================
@@ -337,7 +337,7 @@ mpls ldp advertise-labels
 
 ### 5. HQ-EDGE — NAT Configuration
 
-```
+```cisco
 ! ========================================
 ! HQ-EDGE — NAT Configuration
 ! ========================================
@@ -378,7 +378,9 @@ router ospf 1
 
 ## ✅ Verification Screenshots
 
-### 1. HQ to Delhi Ping
+### 1. HQ to Delhi Ping Test ✅
+
+![Ping HQ to Delhi](Screenshots/Ping-HQ-to-Delhi.png.png)
 
 ```
 HQ-CORE# ping 172.16.4.1
@@ -389,11 +391,13 @@ Sending 5, 100-byte ICMP Echos to 172.16.4.1, timeout is 2 seconds:
 Success rate is 100 percent (5/5)
 ```
 
-**✅ HQ ↔ Delhi — End-to-End Connectivity**
+**✅ HQ ↔ Delhi — End-to-End Connectivity Verified**
 
 ---
 
-### 2. HQ to Bangalore Ping
+### 2. HQ to Bangalore Ping Test ✅
+
+![Ping HQ to Bangalore](Screenshots/Ping-HQ-to-Bangalore.png.png)
 
 ```
 HQ-CORE# ping 172.16.5.1
@@ -404,11 +408,13 @@ Sending 5, 100-byte ICMP Echos to 172.16.5.1, timeout is 2 seconds:
 Success rate is 100 percent (5/5)
 ```
 
-**✅ HQ ↔ Bangalore — End-to-End Connectivity**
+**✅ HQ ↔ Bangalore — End-to-End Connectivity Verified**
 
 ---
 
-### 3. HQ to Pune Ping
+### 3. HQ to Pune Ping Test ✅
+
+![Ping HQ to Pune](Screenshots/Ping-HQ-to-Pune.png.png)
 
 ```
 HQ-CORE# ping 172.16.6.1
@@ -419,11 +425,13 @@ Sending 5, 100-byte ICMP Echos to 172.16.6.1, timeout is 2 seconds:
 Success rate is 100 percent (5/5)
 ```
 
-**✅ HQ ↔ Pune — End-to-End Connectivity**
+**✅ HQ ↔ Pune — End-to-End Connectivity Verified**
 
 ---
 
-### 4. HQ to P-CORE Router Ping
+### 4. HQ to P-CORE Router Ping Test ✅
+
+![Ping HQ to P-CORE](Screenshots/Ping-HQ-to-P-CORE.png)
 
 ```
 HQ-CORE# ping 172.16.7.34
@@ -438,22 +446,9 @@ Success rate is 100 percent (5/5)
 
 ---
 
-### 5. HQ to Internet Ping
+### 5. OSPF Neighbor Verification ✅
 
-```
-HQ-CORE# ping 8.8.8.8
-
-Type escape sequence to abort.
-Sending 5, 100-byte ICMP Echos to 8.8.8.8, timeout is 2 seconds:
-!!!!!
-Success rate is 100 percent (5/5)
-```
-
-**✅ HQ ↔ Internet — NAT Working**
-
----
-
-### 6. OSPF Neighbor (PE1 to P-CORE)
+![OSPF Neighbor Status](Screenshots/OSPF-Neighbor.png)
 
 ```
 PE1# show ip ospf neighbor
@@ -462,40 +457,13 @@ Neighbor ID     Pri   State           Dead Time   Address         Interface
 4.4.4.4           1   FULL/DR         00:00:33    172.16.7.34     GigabitEthernet0/1
 ```
 
-**✅ OSPF Adjacency — FULL State**
+**✅ OSPF Adjacency — FULL State Achieved**
 
 ---
 
-### 7. MPLS LDP Neighbor
+### 6. Traceroute Path Optimization ✅
 
-```
-PE1# show mpls ldp neighbor
-
-Peer LDP Ident: 4.4.4.4:0
-  TCP connection: 172.16.7.34 - 172.16.7.33
-  State: Operational
-```
-
-**✅ MPLS LDP — Established**
-
----
-
-### 8. MPLS Forwarding Table
-
-```
-PE1# show mpls forwarding-table
-
-Local  Outgoing    Prefix            Bytes Label  Outgoing   Next Hop
-Label  Label       or Tunnel Id      Switched    Interface
-16     Pop Label   172.16.4.0/24     0           Gi0/0      172.16.7.5
-17     20          172.16.5.0/24     0           Gi0/1      172.16.7.34
-```
-
-**✅ MPLS Labels — Forwarding Active**
-
----
-
-### 9. Traceroute (HQ to Bangalore)
+![Traceroute HQ to Bangalore](Screenshots/Traceroute-HQ-to-Bangalore.png)
 
 ```
 HQ-CORE# traceroute 172.16.5.1
@@ -506,21 +474,7 @@ HQ-CORE# traceroute 172.16.5.1
   4 172.16.5.1 (BR2-CORE) 5 msec 5 msec 5 msec
 ```
 
-**✅ Traffic Path Optimized — Via P-CORE**
-
----
-
-### 10. NAT Translations
-
-```
-HQ-EDGE# show ip nat translations
-
-Pro Inside global      Inside local       Outside local      Outside global
-icmp 203.0.113.1:1     172.16.0.10:1      8.8.8.8:1          8.8.8.8:1
-icmp 203.0.113.1:2     172.16.4.10:1      8.8.8.8:2          8.8.8.8:2
-```
-
-**✅ NAT Translation — Active**
+**✅ Traffic Path Optimized — Via P-CORE Router**
 
 ---
 
@@ -547,32 +501,56 @@ icmp 203.0.113.1:2     172.16.4.10:1      8.8.8.8:2          8.8.8.8:2
 | **Routing** | OSPF (Multi-Area), Static Routing, Default Routing |
 | **Switching** | VLANs, Trunking, Inter-VLAN Routing (SVI) |
 | **WAN** | MPLS, LDP, Point-to-Point Links |
-| **Security** | SSH, NAT, ACLs |
+| **Security** | SSH, NAT/PAT, ACLs |
 | **IP Services** | DHCP, DNS |
 | **Troubleshooting** | show commands, ping, traceroute |
+| **Simulator** | GNS3, Cisco IOS Configuration |
 
 ---
 
-## 🔗 GitHub Repository Structure
+## 🔗 Repository Structure
 
 ```
-Project1-MultiSite-Enterprise/
+Multi-Site-Enterprise-Network-with-MPLS/
 ├── README.md
-├── Topology/
-│   └── network-diagram.png
+├── Multi Site Enterprise.md (This file)
+├── Overview.mp4
 ├── Screenshots/
-│   ├── Ping-HQ-to-Delhi.png
-│   ├── Ping-HQ-to-Bangalore.png
-│   ├── Ping-HQ-to-Pune.png
+│   ├── Ping-HQ-to-Delhi.png.png
+│   ├── Ping-HQ-to-Bangalore.png.png
+│   ├── Ping-HQ-to-Pune.png.png
 │   ├── Ping-HQ-to-P-CORE.png
-│   ├── Ping-HQ-to-Internet.png
 │   ├── OSPF-Neighbor.png
-│   ├── MPLS-LDP-Neighbor.png
-│   ├── MPLS-Forwarding-Table.png
 │   ├── Traceroute-HQ-to-Bangalore.png
 │   └── NAT-Translations.png
+├── Topology/
+│   └── network-diagram.png
+├── Configurations/
+│   ├── BR1-CORE.txt
+│   ├── BR1-EDGE.txt
+│   ├── PE1.txt
+│   ├── PE2.txt
+│   ├── PE3.txt
+│   ├── P-CORE.txt
+│   ├── HQ-EDGE.txt
+│   └── HQ-CORE.txt
 └── GNS3-Project/
     └── Project1.gns3
 ```
 
 ---
+
+## 🚀 How to Use This Project
+
+1. **Download GNS3** from [gns3.com](https://gns3.com)
+2. **Import Project**: Load `Project1.gns3` in GNS3
+3. **Add IOS Images**: Configure Cisco 7200 and IOSvL2 images
+4. **Apply Configurations**: Copy configs from this document to each router/switch
+5. **Run Simulations**: Start nodes and verify connectivity using ping/traceroute
+6. **Check Screenshots**: Compare your outputs with verification screenshots
+
+---
+
+**Complete Networking Project - Ready for Portfolio! 🎯**
+
+**GitHub: [@kamleshsande85](https://github.com/kamleshsande85)**
