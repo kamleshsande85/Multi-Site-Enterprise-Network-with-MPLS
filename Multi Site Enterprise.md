@@ -11,7 +11,8 @@
 The detailed network topology for this project is included in the GNS3 project file (text-based) and a diagram image in the repository:
 
 - GNS3 project file (open in GNS3 to view full topology): `GNS3-Project/Project1.gns3`
-- Visual diagram (PNG): `Topology/network-diagram.png`
+- Visual diagram (PNG):  
+  ![Network Diagram](Topology/network-diagram.png)
 
 You can open Project1.gns3 in GNS3 to load the exact device layout, links and interface mappings used in this lab.
 
