@@ -1,6 +1,6 @@
 # 🌐 Multi-Site Enterprise Network with MPLS
 
-> **A complete enterprise network implementation demonstrating advanced routing, switching, and WAN technologies using GNS3 and Cisco IOS**
+> **A hands-on enterprise networking simulation demonstrating routing, switching, and WAN technologies using GNS3 and Cisco IOS**
 
 ---
 
@@ -15,7 +15,7 @@ This project showcases a production-like multi-site enterprise network spanning 
 - ✅ **VLAN segmentation** for network isolation
 - ✅ **SSH management** for secure access
 
-**Project Status:** ✅ **COMPLETE & VERIFIED**
+**Project Status:** Lab implementation with documented verification screenshots
 
 ---
 
